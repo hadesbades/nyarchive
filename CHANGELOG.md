@@ -2,6 +2,16 @@
 
 Each version's section becomes the notes the app shows for that update (`npm run release:manifest`). Write it for players, not developers.
 
+## [0.1.6]
+- **The playhead stays where you put it while you trim:** dragging the start or end of a clip no longer moves the playhead. While you drag, the preview shows the frame at the edge you're trimming, then goes back to the playhead when you let go. A drag now also ends properly when you let go of the mouse outside the timeline or the window.
+- **Timeline thumbnails really stop stretching:** thumbnails could still look stretched or squashed at some zoom levels. Now they keep the video's real proportions at every zoom, more of them appear as you zoom in, and on long clips only the part you can see is loaded.
+- **Songs can go past the end of a video:** a song or sound you paste or drag onto the timeline can now be moved past where a video clip ends. Before, it stopped at the video's end, as if the video's own sound were in the way.
+- **AI tools, honest progress and a Cancel button:** while AI upscaling or smooth motion works on a clip, a Cancel button sits next to "Working…". It stops the AI tool right away, cleans up its half-finished files and leaves your clip as it was. The progress bar no longer jumps back, and the time left settles down instead of climbing.
+- **Queue times you can trust:** the Queue shows when each waiting job will start and how long it takes by itself, plus when the whole queue will be done, based on how fast your PC really ran earlier jobs. The times no longer keep growing while you wait.
+- **Faster export estimates:** the size and time estimates in the Export window appear sooner (about 1.7 instead of 2.3 seconds, and about 1.8 instead of 8 seconds for an exact file size), and switching back to a setting you already tried shows its estimate within about half a second, without measuring again.
+- **Nyarchive Free:** the before/after preview of an effect shows the selected clip's picture without sound, and the exact-frame preview comes out at up to 1080p, like Free exports. A Free export still waiting in the Queue when Nyarchive closes needs to be exported again from the editor after a restart.
+- **Stricter Pro checks:** a Pro licence that was revoked or has expired is now noticed, and jobs in the Queue check for Pro again when they start.
+
 ## [0.1.5]
 - **Less frame rate lost to Instant Replay:** Nyarchive now asks Windows for only as many screen pictures as the recording needs, instead of every picture your monitor shows. Each picture is a full-screen copy on your graphics card, which is what cost games frame rate (the encoder costs almost nothing). Recording at 60 fps on a 180 Hz screen, an uncapped game went from about 9 % lower frame rate to about 4–5 %. On Windows 11, SDR recordings at your screen's own resolution also switch from Desktop Duplication (about 15 % lower) to this lighter capture. Every frame still makes it into the recording; 120 and 144 fps work as before.
 - **HDR10 recording lighter and smoother:** HDR10 now records from Windows Graphics Capture's HDR frames instead of Desktop Duplication (Windows 11). Same HDR picture; with a demanding game running, about 8 % more game frame rate and about 20-35 % more new pictures in the recording at 60, 120 and 144 fps, and the mouse cursor now has the brightness you see on screen.
