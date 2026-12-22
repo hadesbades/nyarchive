@@ -1,24 +1,52 @@
 # Nyarchive
 
-A cosy, catgirl-themed Windows app for clipping your gameplay, editing the clips and compressing them (=^･ω･^=). Everything happens on your PC: no account, no ads, no tracking and no cloud uploads.
+A cosy, catgirl-themed Windows app for clipping your gameplay, editing the clips, making GIFs and stickers from them, and shrinking them to the size you need (=^･ω･^=). Everything happens on your PC: no account, no ads, no tracking and no cloud uploads.
 
 **[Download the newest version](../../releases/latest)** (download `Nyarchive_x.y.z_x64-setup.exe`, then run it). Nyarchive updates itself after that.
 
 ![Nyarchive's home page: instant replay, recording, screenshots and your recent clips](screenshots/home.png)
 
 ## What it does
-- **Clip Studio:** press a hotkey to save the last minutes of gameplay (instant replay), or record, or take screenshots. Game sound and your microphone are on separate tracks, and each game gets its own folder.
-- **Editor:** cut clips on a multitrack timeline, then add text, music, fades, slow motion, colour and effects.
-- **Compressor:** shrink videos to an exact size, for example under 10 MB for Discord.
-- **AI tools:** sharpen and enlarge videos and pictures (Real-ESRGAN), or make motion smoother (RIFE).
-- **Themes:** anime colour themes, or use your own picture as the background and Nyarchive matches the colours to it.
 
-## Screenshots
-| Clip Studio | Editor |
+### Clip Studio
+- **Instant replay:** press a hotkey to save the last minutes of your gameplay. You can also record or take screenshots.
+- **Record one window:** only the game or program you pick is in your recording, even when something else covers it.
+- **Overlays:** put pictures, GIFs or your webcam on your recordings.
+- **Tidy by itself:** game sound and your microphone are on separate tracks, and each game gets its own folder.
+
+![Clip Studio: instant replay is on, with clips sorted by game](screenshots/clip-studio.png)
+
+### Editor
+- **As many tracks as you like:** put videos, pictures, GIFs, text and music on top of each other, and mute any track.
+- **Edit right on the picture:** drag, resize and turn things on the preview. They snap to the edges, the centre and each other.
+- **Effects:** fades, slow motion, colour, motion blur, noise removal and more. Several can run on your graphics card.
+- **Markers:** name and colour the moments you want to find again.
+
+![Editor with a title, a sticker, two clips and coloured markers on the timeline](screenshots/editor.png)
+
+### Creative Studio
+- **Photo Editor:** crop, colours, text, and drawing on layers with brushes, shapes, arrows and pen pressure. An AI on your PC can remove objects you don't want.
+- **GIF Maker:** turn part of a video into a GIF, edit its frames, and make it fit a file size.
+- **Sticker Maker:** cut a character or object out of a picture.
+- **AI Upscale:** make pictures bigger and sharper.
+
+| Draw on your screenshots | Make a GIF from a clip |
 |---|---|
-| ![Clip Studio: instant replay status and clips sorted by game](screenshots/clip-studio.png) | ![Editor with a clip on the timeline and the AI upscale effect](screenshots/editor.png) |
-| **Compressor** | **Themes** |
-| ![Compressor settings for an exact file size or quality](screenshots/compressor.png) | ![Appearance settings with a pink-to-purple gradient and a custom logo](screenshots/themes.png) |
+| ![Photo Editor: a circle and an arrow drawn on a screenshot](screenshots/draw.png) | ![GIF Maker: frames taken from a video, with the expected file size](screenshots/gif-maker.png) |
+
+### Compressor and Archive
+- **Compressor:** shrink videos to an exact size, for example under 10 MB for Discord. It can do many videos in one go.
+- **Archive:** find your clips, pictures, stickers and GIFs in one place.
+- **Themes:** choose a dark or light colour theme and the colours of your mascot.
+
+| Compressor | Archive in a light theme |
+|---|---|
+| ![Compressor set to a target size of 10 MB](screenshots/compressor.png) | ![Archive with clips and pictures in the Strawberry Milk theme](screenshots/themes.png) |
+
+## Free and Pro
+Nearly everything is free. Free recordings and exports go up to 1080p at 60 fps and have a small Nyarchive watermark that you can move and resize.
+
+**Nyarchive Pro** adds up to 4K at 144 fps, no watermark (or your own logo), AI upscaling and AI smooth motion for videos, and more ways to change the look, such as your own background picture, gradients and app logo.
 
 ## Installing
 Run the downloaded `Nyarchive_x.y.z_x64-setup.exe`. Windows may show **"Windows protected your PC"**, because Nyarchive is new and not yet known to SmartScreen. Click **More info**, then **Run anyway**.
