@@ -2,6 +2,44 @@
 
 Each version's section becomes the notes the app shows for that update (`npm run release:manifest`). Write it for players, not developers.
 
+## [0.1.9]
+### New
+- **Record one window:** pick a game or program in Settings → Capture → Record, and only that window is in your replays and recordings, even when something covers it. While it's minimised or closed, the recording waits.
+- **GIFs from videos:** click "From a video" in the GIF Maker, pick the part you want, and choose the frame rate, size and speed. You see roughly how big the file will be and can preview the finished GIF before saving.
+- **GIFs that fit a file size:** type a target size and click "Fit to size". Nyarchive finds the best colours and size that stay under it. You can also keep only every 2nd, 3rd or 4th frame for a much smaller file.
+- **Move and resize on the preview:** drag text, pictures, GIFs and videos in the Editor, pull a corner to resize them, or turn them with the knob. They snap to the edges, the centre and each other. Select several to move them together or line them up.
+- **As many tracks as you like:** add, rename and reorder video and audio tracks. Drag a clip up or down to another track to put it in front or behind.
+- **Mute a track:** the speaker button silences a track in the preview and in your export.
+- **Video only or audio only:** choose which part of a video goes onto the timeline.
+- **Better markers:** each one has a flag on the timeline that you can click to name, colour or delete it.
+- **Easier timeline:** zooming keeps the playhead in place (or your mouse, if you prefer), the middle mouse button moves the view, and every clip shows its length.
+- **More for drawing:** paint only over what is already there with Alpha Lock, merge layers, move around with the Hand tool, and use pen pressure and the eraser end of a drawing tablet.
+- **Effects on your graphics card:** frame interpolation, motion blur and strong noise removal can finish several times faster. New interpolation and motion blur effects use it by themselves on NVIDIA RTX cards.
+- **"Photo, faster" for AI upscaling a clip:** at 2×, it takes about a quarter of the time of "Photo". Fine texture comes out softer.
+
+### Better
+- **Faster pictures and GIFs:** a 16× upscaled picture took 8 seconds instead of 20 in my test, and large GIFs save two to four times as fast.
+- **Less waiting:** the first fill in Remove object, AI smooth motion, reversing a clip, size targets in the Compressor and the timeline's pictures are all quicker.
+- **Less work in the background:** a GIF left open in the GIF Maker no longer keeps your processor busy while you're on another page.
+
+### Fixed
+- **Recording on AMD graphics:** on some AMD laptops recording stopped right away. Nyarchive now tries other ways to record and switches to the processor if none of them work. I couldn't test this on a real AMD card yet, so if you have one, please tell me how it goes.
+- **Laggy recordings with a camera overlay:** on a busy PC, a webcam overlay could pull a 60 fps recording down to 5-15. It's now much smoother, but can still drop frames while a game uses your graphics card fully.
+- **Instant Replay keeps going:** it could switch itself off when you locked Windows or updated your graphics driver. Interruptions, such as a game changing its display mode, also leave much smaller gaps.
+- **Clips start with a picture:** saved clips could begin with up to a second of sound over a black or frozen picture.
+- **No clip gets lost:** saving two replays or screenshots right after each other keeps both, and a clip is still finished if your graphics card can't add the watermark.
+- **The start sound stays out of your microphone:** a headset could pick it up at the beginning of a recording.
+- **Clip Studio:** it shows the real size of the replay buffer again, and adding a clip to the Archive no longer removes it there.
+- **Exports:** no more single black frame between two clips.
+- **Compressor:** exact file sizes and two passes work again with x264, VP9 and AV1. If a size can't be reached, it says why.
+- **Cutting .ts and .mts videos:** picture and sound now stay together.
+- **Editor timeline:** locked tracks really stay locked, and Zoom to fit works on videos longer than about 9 minutes.
+- **Deleted files in an open edit:** once you remove a missing file's clips, you can export again.
+- **Drawing:** strokes on a lower layer look right while you draw, pen strokes no longer break off, and zooming with the wheel keeps the picture under your cursor.
+- **4× anime upscaling** repairs itself if some of its model files went missing.
+- **Your own logo:** Nyarchive no longer rewrites its shortcuts every 5 minutes, which made Windows reload its icons.
+- **Pro keys:** Nyarchive recognises your PC after a Windows reset if your clips folder is still there. Replaced keys work on the PC that already had Pro, a mistyped key no longer gives up a working one, and a switched-off key gets a clear message.
+
 ## [0.1.8]
 ### New
 - **Overlays on your recordings:** put pictures, GIFs or your webcam on top of your recordings and Instant Replay (Settings → Capture → Overlays). Drag them around, resize them from a corner, change which one is on top or switch them off. The watermark always stays on top. Overlays cost about one processor core at 1080p and 60 fps and are left out of HDR10 recordings and screenshots.
