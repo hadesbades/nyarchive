@@ -26,7 +26,7 @@ A cosy, catgirl-themed Windows app for clipping your gameplay, editing the clips
 - **Markers:** name and colour the moments you want to find again.
 - **Undo, even tomorrow:** open a project again and you can still go back through your last steps.
 
-![Editor with a title, a sticker, two clips and coloured markers on the timeline](screenshots/editor.png)
+![Editor with a title, a sticker with keyframes, three clips, a transition and coloured markers on the timeline](screenshots/editor.png)
 
 ### Creative Studio
 - **Photo Editor:** crop, colours, text, and drawing on layers with brushes, shapes, arrows and pen pressure. An AI on your PC can remove objects you don't want. Save everything as a project and go on with it later.
