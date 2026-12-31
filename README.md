@@ -19,13 +19,17 @@ A cosy, catgirl-themed Windows app for clipping your gameplay, editing the clips
 ### Editor
 - **As many tracks as you like:** put videos, pictures, GIFs, text and music on top of each other, and mute any track.
 - **Edit right on the picture:** drag, resize and turn things on the preview. They snap to the edges, the centre and each other.
-- **Effects:** fades, slow motion, colour, motion blur, noise removal and more. Several can run on your graphics card.
+- **Trim quickly:** ripple, roll, slip and slide clips, and play forwards or backwards with J, K and L. You can change the keys for these and many other actions.
+- **Transitions:** click the + where two clips meet for a crossfade, fade through black, wipe, slide or zoom.
+- **Animation:** let position, size, crop, colours and effects change over time with keyframes, and shape the movement with curves.
+- **Colour and effects:** LUTs, masks, blend modes, fades, slow motion, motion blur, noise removal and more. Several can run on your graphics card.
 - **Markers:** name and colour the moments you want to find again.
+- **Undo, even tomorrow:** open a project again and you can still go back through your last steps.
 
 ![Editor with a title, a sticker, two clips and coloured markers on the timeline](screenshots/editor.png)
 
 ### Creative Studio
-- **Photo Editor:** crop, colours, text, and drawing on layers with brushes, shapes, arrows and pen pressure. An AI on your PC can remove objects you don't want.
+- **Photo Editor:** crop, colours, text, and drawing on layers with brushes, shapes, arrows and pen pressure. An AI on your PC can remove objects you don't want. Save everything as a project and go on with it later.
 - **GIF Maker:** turn part of a video into a GIF, edit its frames, and make it fit a file size.
 - **Sticker Maker:** cut a character or object out of a picture.
 - **AI Upscale:** make pictures bigger and sharper.
