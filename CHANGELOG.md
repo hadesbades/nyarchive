@@ -2,6 +2,73 @@
 
 Each version's section becomes the notes the app shows for that update (`npm run release:manifest`). Write it for players, not developers.
 
+## [0.2.0]
+**Happy New Year!** 🎉 Thank you for using Nyarchive. I hope 2027 brings you lots of great clips (=^･ω･^=)
+
+### New
+- **A new playback engine for the Editor's preview:** jumping around and dragging the playhead are much faster, and several videos at once stay in step. It's on for everyone, also after this update. If a picture looks wrong or playback isn't smooth, switch to Standard in Settings → Editor → Preview playback, and back whenever you like. Your projects, edits and exports are the same with both. I could only test it on one PC with an NVIDIA card, so if you have AMD or Intel graphics, please tell me how it goes.
+- **It asks when something's wrong:** if the new engine keeps having problems on your PC, Nyarchive suggests Standard once and tells you why. It never switches by itself. If Nyarchive closed all of a sudden while the new engine was playing, the Editor asks at the next start which one to use.
+- **Ripple, roll, slip and slide:** four new timeline tools (B, N, Y, U; V selects again). A note at your mouse shows how far you've gone and what's in the way, and one Undo takes it back.
+- **Ripple all tracks:** a switch above the timeline moves everything behind an edit along with it, markers too. Switch off the sync lock of a track that should stay where it is.
+- **J, K and L:** play backwards, stop and play forwards. Press J or L again for 2×, 4× and 8×, or hold K and press one of them to go a single frame. Backwards plays without sound.
+- **Your own keys for the Editor:** change 36 of its shortcuts in Settings → Hotkeys. If a key is already taken, it tells you by what.
+- **Curve editor:** shape how a keyframe speeds up and slows down by pulling its handles, or pick a ready-made curve. The button for it is next to the keyframe button and lights up once there is a keyframe.
+- **Animate more:** crop, all colour sliders, blur, sharpen, vignette and grain can have keyframes now.
+- **LUTs:** load a `.cube` file onto a clip and choose how strong it is. Keep the file where it is, your project only remembers the place.
+- **Blend modes:** nine ways to mix a clip with what's below it, such as Screen, Multiply and Overlay.
+- **Masks:** show only a round or square part of a clip, or everything around it, with an edge as soft as you like.
+- **New transitions:** wipe, slide and zoom, next to crossfade and fade through black. Wipe and slide go in four directions.
+- **Transitions right on the timeline:** click the + where two clips meet to add, change or remove one. If a transition couldn't be seen there, for example a crossfade in a recording you only cut in two, the Editor tells you why.
+- **Volume lines:** drag the line on a clip's sound to make it louder or quieter, and Ctrl+click it to add a point.
+- **Text:** letter spacing and line height.
+- **Undo after reopening:** the Editor remembers your last 1,000 steps of a project, so you can still undo when you open it again tomorrow. The Photo Editor does the same with its last 100. That works for recovered edits too. The steps stay on your PC and are not in the project file. Only the projects you used last keep them.
+- **Choose where projects go:** pick your own projects folder in Settings → Storage. Save keeps using the place you picked for a project; the "Save as" button next to it, or the one in the notification, lets you pick another folder or name. The notification can also show you the folder.
+- **Save drawings as projects:** the Photo Editor can save everything you did to a picture (layers, strokes, texts, removed objects) in one `.nyadraw` file, so you can go on with it later or on another PC. The picture itself is inside. "Save project" asks where to every time, and Ctrl+S saves straight into the project that's open.
+- **Nothing drawn gets lost:** the Photo Editor asks before you open something else over unsaved changes, and older versions of a saved project are kept in the backups folder.
+
+### Better
+- **Smoother timeline:** scrolling, zooming and dragging stay quick with hundreds of clips.
+- **Edit while it plays:** cutting or changing a clip no longer interrupts playback.
+- **Smoother playback:** the preview gives your graphics card less to do, most of all on monitors with a high refresh rate, and the timeline's detailed pictures wait until you pause.
+- **Playback on a busy PC:** if the new engine can't keep up, it shows smaller pictures for a moment and the sound goes on. When you pause, you see full quality again.
+- **Long exports:** projects with 200 and more clips no longer fill up your memory. One with 500 clips stayed under 3 GB in my test.
+- **Autosave you can trust:** it now saves at the latest 30 seconds after a change even while you keep editing, tells you if it can't, and saves the last change before Nyarchive closes or updates.
+- **More undos:** 1,000 steps in the Editor instead of 200, and 100 in the Photo Editor instead of 30.
+- **Open project** shows videos and picture projects too, not only Editor projects. Each one opens where it belongs.
+- **Recent projects** moved up on Home and lists your picture projects as well.
+- **Many unsaved edits** no longer fill up Home: you see the newest one, and the others with one click.
+- **Pen pressure:** lines run out thinly, their edges are even, and long strokes stay fast. A hand or finger on the screen no longer keeps the pen from drawing. I don't have a drawing tablet, so I tested this with a simulated pen only.
+- **Volume mixer:** Nyarchive shows up with its own name and icon instead of "Microsoft Edge WebView2". In the Xbox Game Bar (Win+G) you see a second one, "Nyarchive (recording)", as soon as system sound is recorded. The Game Bar lists every program that records it, and I found no way around that.
+- **Update notes** are shown with headings and lists.
+
+### Fixed
+**Exports**
+- **Same colours as the preview:** many recordings, pictures and texts came out with slightly different colours. If you export an old project again, it can look a little different from before: that's the picture the preview showed all along. Exporting such recordings takes a bit longer now.
+- **Colour sliders:** the preview only came close to what they do in an export. Now both show the same.
+- **Shadows and highlights:** lifted shadows and lowered highlights were missing.
+- **Blur on a zoomed clip** only blurred sideways.
+- **Exports that stopped** when a clip had a zoom together with a fade, a rotation, sharpen, blur or a vignette.
+- **Exports that hang** are stopped with a message after two minutes without any progress.
+
+**Editor**
+- **Sound in the preview** came a little late, and the picture ran behind it.
+- **The preview comes back** after your graphics driver was reset or updated.
+- **"Exact frame"** was too dark, and showed the wrong moment for .ts and .mts videos.
+- **A paused video** could show the picture just before the right one.
+- **Freeze frames** of HDR videos were pale. Make old ones again to get the right colours.
+- **Clips no longer disappear for a moment** when you zoom the timeline.
+- **The length shown on a clip** could stretch across the whole clip.
+- **Ripple delete** could leave a video's sound where it was.
+- **Transition length:** changing it now changes the video's sound as well.
+- **Save after Undo:** if you had saved a project under a new name and then went back a few steps, Save wrote over the old file.
+
+**Everything else**
+- **Replays and recordings without system sound:** turning down or muting the wrong Nyarchive in the volume mixer made your recordings quiet or silent, even after a restart. Nyarchive now puts it back to full by itself, also while it records.
+- **Layer numbers in the Photo Editor:** a new layer no longer gets a number that's already taken.
+- **File properties:** the copyright line of the program had broken characters.
+
+Projects can't be opened in 0.1.9 any more once they use wipe, slide or zoom, a curve, keyframes for crop, colours or effects, a LUT, a blend mode, a mask, or the new text spacing. All others still can. When you save an old project with one of them for the first time, Nyarchive keeps its last old version in the backups folder.
+
 ## [0.1.9]
 ### New
 - **Record one window:** pick a game or program in Settings → Capture → Record, and only that window is in your replays and recordings, even when something covers it. While it's minimised or closed, the recording waits.
